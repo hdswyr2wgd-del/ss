@@ -6,7 +6,7 @@
 
 ## 1. Approach
 
-在 `README.md` 末尾追加一个 `## 如何提交任务` 小节。小节先说明通过 GitHub Issues 页面创建 Issue 的步骤，并列出提交时应包含的要素（任务目标、验收条件），再给出一个以本任务为例的完整示例。原有内容不改动，只做追加。
+在 `README.md` 末尾追加一个 `## 如何提交任务` 小节。小节先说明通过 GitHub Issues 页面创建 Issue 的步骤，并列出提交时应包含的要素（任务目标、验收条件），再给出一个以本任务为例的完整示例。原有内容不改动，只做追加。按 PR #2 评审意见，步骤顺序调整为：先打开新建 Issue 页面并填写标题、任务目标和验收条件，最后一步再点击创建 Issue 按钮提交。
 
 ## 2. Alternatives considered
 
@@ -36,6 +36,7 @@
 | AC-4 | 检查示例包含“任务目标”和“验收条件” | manual |
 | AC-5 | 检查三个 SDD 文件存在且 PR 描述链接它们 | manual |
 | AC-6 | `gh issue view 1 --comments` 检查回复中包含 PR 链接 | manual |
+| AC-7 | 检查 `README.md` 步骤顺序：填写标题/任务目标/验收条件在前，点击创建 Issue 按钮为最后一步 | manual |
 
 ## 6. Risks and mitigations
 
@@ -52,3 +53,5 @@ git status --short
 ## 8. Decisions and deviations
 
 - 新小节正文使用中文以匹配 Issue 请求与小节标题；原有英文内容保持不变。
+- 按 PR #2 评审意见调整步骤顺序：新建 Issue 页面入口放在第 1 步，“点击创建 Issue”放在最后一步。
+- 评审人 hdswyr2wgd-del 按交付要求计入 PR 分支各提交的 Co-authored-by。

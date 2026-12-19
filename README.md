@@ -8,10 +8,11 @@ Coding agents must follow [AGENTS.md](AGENTS.md). Ticket templates live in `spec
 
 通过 GitHub Issues 提交任务：
 
-1. 打开仓库的 [New issue](https://github.com/hdswyr2wgd-del/ss/issues/new) 页面，填写标题并创建 Issue。
-2. 在描述中写明**任务目标**（要解决什么问题、期望达成什么结果）。
+1. 打开仓库的 [New issue](https://github.com/hdswyr2wgd-del/ss/issues/new) 页面。
+2. 填写标题，并在描述中写明**任务目标**（要解决什么问题、期望达成什么结果）。
 3. 列出可检查的**验收条件**，让完成标准可以直接验证。
 4. 如有需要，补充范围说明（需要改动或明确不需要改动的内容）。
+5. 点击 **创建 Issue** 按钮提交。
 
 创建后由维护者确认，并按 [AGENTS.md](AGENTS.md) 中的 SDD 流程处理。
 

@@ -28,6 +28,7 @@
 - FR-2: `README.md` 新增标题为“如何提交任务”的小节。
 - FR-3: 该小节说明如何在 GitHub 创建 Issue。
 - FR-4: 该小节给出包含“任务目标”和“验收条件”的示例。
+- FR-5: 创建 Issue 的步骤中，读者先填写标题、描述（任务目标）和验收条件，最后一步才点击创建 Issue 按钮提交（PR #2 评审意见）。
 
 ### Non-functional and constraints
 
@@ -42,6 +43,7 @@
 - AC-4: 该小节包含一个示例，示例中同时出现任务目标和验收条件。
 - AC-5: 代码分支包含 `specs/readme-task-guide-7acbfdb83d0c/` 下的三个 SDD 文件，PR 描述链接这三个文件。
 - AC-6: 创建 PR 后在 Issue #1 下回复 PR 链接。
+- AC-7: 给定 `README.md` 中“如何提交任务”的编号步骤，填写标题、任务目标/描述和验收条件的步骤均排在“点击创建 Issue”步骤之前，最后一步是点击创建 Issue 按钮提交。
 
 ## 6. Edge cases and error handling
 
