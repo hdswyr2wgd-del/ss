@@ -1,7 +1,7 @@
 # Specification: 给 README 增加“如何提交任务”说明
 
 - Ticket: 7acbfdb83d0c1f96ce4ce32bb8b6c00b
-- Status: ready
+- Status: implemented
 - Owner: readme-task-guide-7acbfdb83d0c worker
 
 ## 1. Problem and motivation

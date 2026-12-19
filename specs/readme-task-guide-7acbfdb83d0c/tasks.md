@@ -16,10 +16,10 @@ Every task references at least one acceptance criterion and has a verifiable com
   - Change: `README.md`
   - Verify: `git diff -- README.md` 仅显示新增行
   - Result: passed — diff 无删除或修改行，原有 5 行逐字保留。
-- [ ] T-003 [AC-5, AC-6] 提交 SDD 文件与改动，创建 PR 并在 Issue #1 回复 PR 链接
-  - Change: `specs/readme-task-guide-7acbfdb83d0c/`、PR、Issue #1 评论
-  - Verify: `gh pr view --json files,body` 与 `gh issue view 1 --comments`
-  - Result: pending
+- [x] T-003 [AC-5, AC-6] 提交 SDD 文件与改动，创建 PR 并在 Issue #1 回复 PR 链接
+  - Change: `specs/readme-task-guide-7acbfdb83d0c/`、PR #2、Issue #1 评论
+  - Verify: `gh pr view 2 --json files,body` 与 `gh issue view 1 --comments`
+  - Result: passed — PR #2 包含三个 SDD 文件且描述已链接；Issue #1 评论 https://github.com/hdswyr2wgd-del/ss/issues/1#issuecomment-7863380701 已回复 PR 链接。
 
 ## Acceptance verification
 
@@ -29,5 +29,5 @@ Every task references at least one acceptance criterion and has a verifiable com
 | AC-2 | `grep '## 如何提交任务' README.md`：第 7 行命中 | passed |
 | AC-3 | `README.md` 第 9-14 行：GitHub Issues 创建步骤及 `issues/new` 链接 | passed |
 | AC-4 | `README.md` 第 20-28 行：示例含“任务目标”和“验收条件” | passed |
-| AC-5 | <pending> | <pending> |
-| AC-6 | <pending> | <pending> |
+| AC-5 | `gh pr view 2 --json files,body`：文件含 `specs/readme-task-guide-7acbfdb83d0c/{spec,plan,tasks}.md`，PR 描述链接三文件 | passed |
+| AC-6 | `gh issue view 1 --comments`：评论 7863380701 包含 https://github.com/hdswyr2wgd-del/ss/pull/2 | passed |

@@ -2,7 +2,7 @@
 
 - Ticket: 7acbfdb83d0c1f96ce4ce32bb8b6c00b
 - Specification: [spec.md](./spec.md)
-- Status: ready
+- Status: implemented
 
 ## 1. Approach
 
